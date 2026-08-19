@@ -1,0 +1,3020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elephant Hills Tour Management | Experience Africa</title>
+
+    <meta name="description"
+          content="Explore unforgettable African wildlife, nature, hiking and safari experiences with Elephant Hills Tour Management.">
+    <meta name="keywords"
+          content="African safari, Gatakaini tours, Kenya tourism, elephant safari, nature tours, hiking, wildlife">
+    <meta name="author" content="Elephant Hills Tour Management">
+
+    <meta property="og:title" content="Elephant Hills Tour Management">
+    <meta property="og:description"
+          content="Experience Africa. Discover Nature. Create Memories.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           ELEPHANT HILLS TOUR MANAGEMENT
+           ONE-FILE WEBSITE
+           ========================================================= */
+
+        :root {
+            --black: #050807;
+            --black-soft: #0a100d;
+            --charcoal: #101815;
+            --green-dark: #0b2117;
+            --green: #18d879;
+            --green-bright: #43ff9b;
+            --cyan: #16e5ff;
+            --gold: #e5b95c;
+            --white: #ffffff;
+            --text: #e6eee9;
+            --muted: #a8b5ae;
+            --border: rgba(255,255,255,.12);
+            --glass: rgba(5,12,9,.62);
+            --shadow: 0 25px 80px rgba(0,0,0,.5);
+            --radius: 22px;
+            --transition: .35s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: var(--black);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        ::selection {
+            background: var(--green);
+            color: #001108;
+        }
+
+        /* =========================================================
+           GLOBAL
+           ========================================================= */
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+        .section {
+            position: relative;
+            padding: 110px 0;
+            overflow: hidden;
+        }
+
+        .section-title {
+            max-width: 750px;
+            margin-bottom: 55px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--green-bright);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: .75rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 35px;
+            height: 2px;
+            background: var(--green);
+            box-shadow: 0 0 12px var(--green);
+        }
+
+        h1,
+        h2,
+        h3 {
+            line-height: 1.15;
+        }
+
+        h1,
+        h2 {
+            font-family: "Playfair Display", serif;
+        }
+
+        h2 {
+            font-size: clamp(2.2rem, 5vw, 4rem);
+            color: white;
+            margin-bottom: 18px;
+        }
+
+        .section-title p {
+            color: var(--muted);
+            max-width: 680px;
+        }
+
+        .glass {
+            background: var(--glass);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 14px 23px;
+            border-radius: 999px;
+            border: 1px solid transparent;
+            font-weight: 800;
+            font-size: .9rem;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            color: #001108;
+            background: var(--green-bright);
+            box-shadow: 0 0 25px rgba(67,255,155,.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 35px rgba(67,255,155,.5);
+        }
+
+        .btn-outline {
+            border-color: rgba(67,255,155,.5);
+            background: rgba(0,0,0,.25);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--cyan);
+            color: var(--cyan);
+            transform: translateY(-3px);
+        }
+
+        /* =========================================================
+           NAVIGATION
+           ========================================================= */
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 18px 0;
+            transition: .3s ease;
+        }
+
+        .navbar.scrolled {
+            background: rgba(3,8,6,.85);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255,255,255,.08);
+            padding: 11px 0;
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 900;
+            letter-spacing: -.5px;
+        }
+
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--green);
+            color: var(--green-bright);
+            box-shadow: 0 0 20px rgba(67,255,155,.2);
+            font-size: 1.3rem;
+        }
+
+        .logo-text span {
+            display: block;
+            font-size: .65rem;
+            letter-spacing: 2px;
+            color: var(--green-bright);
+        }
+
+        .logo-text strong {
+            font-size: .92rem;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: .83rem;
+            font-weight: 600;
+            color: #d9e2dd;
+            transition: .25s;
+        }
+
+        .nav-links a:hover {
+            color: var(--green-bright);
+        }
+
+        .nav-book {
+            color: #001108 !important;
+            background: var(--green-bright);
+            padding: 9px 17px;
+            border-radius: 50px;
+        }
+
+        .hamburger {
+            display: none;
+            border: 0;
+            background: transparent;
+            color: white;
+            font-size: 1.8rem;
+        }
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .hero {
+            min-height: 100svh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, rgba(2,8,5,.9) 0%, rgba(2,8,5,.55) 45%, rgba(2,8,5,.35) 100%),
+                linear-gradient(0deg, rgba(2,8,5,.9), transparent 50%),
+                url("https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=2200&q=85")
+                center/cover;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 75% 30%, rgba(22,229,255,.08), transparent 25%),
+                radial-gradient(circle at 25% 70%, rgba(67,255,155,.08), transparent 25%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 80px;
+            max-width: 820px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            padding: 8px 14px;
+            border: 1px solid rgba(67,255,155,.45);
+            border-radius: 50px;
+            background: rgba(3,12,8,.45);
+            color: var(--green-bright);
+            font-size: .72rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3.1rem, 8vw, 7rem);
+            color: white;
+            letter-spacing: -3px;
+            text-shadow: 0 15px 45px rgba(0,0,0,.5);
+        }
+
+        .hero h1 span {
+            color: var(--green-bright);
+            text-shadow: 0 0 30px rgba(67,255,155,.3);
+        }
+
+        .hero-tagline {
+            margin: 24px 0 15px;
+            color: #f5fff8;
+            font-size: clamp(1.1rem, 2vw, 1.45rem);
+            font-weight: 600;
+        }
+
+        .hero-description {
+            color: #c5d0ca;
+            max-width: 650px;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .hero-bottom {
+            position: absolute;
+            z-index: 5;
+            bottom: 35px;
+            left: 0;
+            right: 0;
+        }
+
+        .scroll-indicator {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #b9c6bf;
+            font-size: .75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .scroll-line {
+            width: 45px;
+            height: 1px;
+            background: var(--green);
+        }
+
+        .particles {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background: var(--green-bright);
+            box-shadow: 0 0 12px var(--green);
+            animation: floatParticle 8s infinite ease-in-out;
+            opacity: .55;
+        }
+
+        @keyframes floatParticle {
+            0%,100% {
+                transform: translateY(0);
+                opacity: .2;
+            }
+            50% {
+                transform: translateY(-70px);
+                opacity: .9;
+            }
+        }
+
+        /* =========================================================
+           TOURS
+           ========================================================= */
+
+        .tours {
+            background:
+                linear-gradient(rgba(4,12,8,.94), rgba(4,12,8,.97)),
+                url("https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1800&q=80")
+                center/cover fixed;
+        }
+
+        .tour-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .tour-card {
+            position: relative;
+            min-height: 530px;
+            overflow: hidden;
+            border-radius: var(--radius);
+            border: 1px solid rgba(255,255,255,.1);
+            background: #0a100d;
+            transition: .45s ease;
+        }
+
+        .tour-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(67,255,155,.45);
+            box-shadow: 0 20px 60px rgba(0,0,0,.45);
+        }
+
+        .tour-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .7s ease;
+        }
+
+        .tour-card:hover .tour-image {
+            transform: scale(1.07);
+        }
+
+        .tour-overlay {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(0deg, rgba(2,8,5,.98) 5%, rgba(2,8,5,.65) 45%, rgba(2,8,5,.05) 100%);
+        }
+
+        .tour-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 30px;
+        }
+
+        .tour-tag {
+            display: inline-block;
+            color: var(--green-bright);
+            background: rgba(0,0,0,.45);
+            border: 1px solid rgba(67,255,155,.35);
+            padding: 6px 10px;
+            border-radius: 50px;
+            font-size: .7rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .tour-content h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .tour-content p {
+            color: #c4d0c9;
+            font-size: .9rem;
+            margin-bottom: 15px;
+        }
+
+        .tour-details {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            color: #dfe9e3;
+            font-size: .75rem;
+            margin-bottom: 18px;
+        }
+
+        .tour-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        /* =========================================================
+           DESTINATIONS
+           ========================================================= */
+
+        .destinations {
+            background:
+                linear-gradient(90deg, rgba(3,9,6,.96), rgba(3,9,6,.78)),
+                url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1900&q=85")
+                center/cover;
+        }
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: 1.4fr .8fr .8fr;
+            grid-auto-rows: 260px;
+            gap: 18px;
+        }
+
+        .destination {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,.1);
+        }
+
+        .destination:first-child {
+            grid-row: span 2;
+        }
+
+        .destination img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .6s;
+        }
+
+        .destination:hover img {
+            transform: scale(1.08);
+        }
+
+        .destination::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 25%, rgba(0,0,0,.85));
+        }
+
+        .destination-content {
+            position: absolute;
+            z-index: 2;
+            bottom: 20px;
+            left: 22px;
+            right: 22px;
+        }
+
+        .destination-content h3 {
+            font-family: "Playfair Display", serif;
+            color: white;
+            font-size: 1.45rem;
+        }
+
+        .destination-content span {
+            color: var(--green-bright);
+            font-size: .75rem;
+        }
+
+        /* =========================================================
+           ABOUT
+           ========================================================= */
+
+        .about {
+            background:
+                linear-gradient(90deg, rgba(3,8,6,.94), rgba(3,8,6,.82)),
+                url("https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1900&q=80")
+                center/cover;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            min-height: 560px;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 1px solid rgba(67,255,155,.25);
+            box-shadow: var(--shadow);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(145deg, transparent, rgba(0,0,0,.5));
+        }
+
+        .about-badge {
+            position: absolute;
+            z-index: 2;
+            bottom: 25px;
+            left: 25px;
+            right: 25px;
+            padding: 20px;
+            border-radius: 18px;
+            background: rgba(3,10,7,.72);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,.13);
+        }
+
+        .about-badge strong {
+            color: var(--green-bright);
+            display: block;
+            font-size: 1.3rem;
+        }
+
+        .about-copy p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 28px;
+        }
+
+        .stat {
+            padding: 20px;
+            border-radius: 18px;
+            background: rgba(255,255,255,.045);
+            border: 1px solid rgba(255,255,255,.09);
+        }
+
+        .stat strong {
+            display: block;
+            color: var(--green-bright);
+            font-size: 1.9rem;
+        }
+
+        .stat span {
+            color: var(--muted);
+            font-size: .78rem;
+        }
+
+        /* =========================================================
+           WHY US
+           ========================================================= */
+
+        .why {
+            background:
+                linear-gradient(rgba(4,12,8,.92), rgba(4,12,8,.96)),
+                url("https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1900&q=80")
+                center/cover;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .feature {
+            padding: 32px 24px;
+            border-radius: 22px;
+            background: rgba(4,12,8,.7);
+            border: 1px solid rgba(255,255,255,.1);
+            transition: .35s;
+        }
+
+        .feature:hover {
+            transform: translateY(-7px);
+            border-color: rgba(22,229,255,.4);
+            box-shadow: 0 20px 50px rgba(0,0,0,.35);
+        }
+
+        .feature-icon {
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            margin-bottom: 22px;
+            font-size: 1.5rem;
+            color: var(--green-bright);
+            border: 1px solid rgba(67,255,155,.3);
+            background: rgba(67,255,155,.06);
+            box-shadow: 0 0 25px rgba(67,255,155,.08);
+        }
+
+        .feature h3 {
+            color: white;
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+
+        .feature p {
+            color: var(--muted);
+            font-size: .85rem;
+        }
+
+        /* =========================================================
+           GALLERY
+           ========================================================= */
+
+        .gallery {
+            background:
+                linear-gradient(rgba(3,8,6,.93), rgba(3,8,6,.97)),
+                url("https://images.unsplash.com/photo-1534567110243-8875d64ca8ff?auto=format&fit=crop&w=1900&q=80")
+                center/cover;
+        }
+
+        .gallery-grid {
+            columns: 3 280px;
+            column-gap: 15px;
+        }
+
+        .gallery-item {
+            position: relative;
+            margin-bottom: 15px;
+            overflow: hidden;
+            border-radius: 17px;
+            break-inside: avoid;
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,.08);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            transition: .5s;
+        }
+
+        .gallery-item::after {
+            content: "VIEW";
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            background: rgba(0,0,0,.5);
+            color: var(--green-bright);
+            font-size: .75rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            opacity: 0;
+            transition: .35s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        /* =========================================================
+           LIGHTBOX
+           ========================================================= */
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: none;
+            place-items: center;
+            padding: 30px;
+            background: rgba(0,0,0,.92);
+            backdrop-filter: blur(12px);
+        }
+
+        .lightbox.active {
+            display: grid;
+        }
+
+        .lightbox img {
+            max-width: 95vw;
+            max-height: 85vh;
+            border-radius: 15px;
+            box-shadow: 0 30px 100px black;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            background: transparent;
+            color: white;
+            border: 0;
+            font-size: 2.3rem;
+        }
+
+        /* =========================================================
+           BOOKING
+           ========================================================= */
+
+        .booking {
+            background:
+                linear-gradient(90deg, rgba(2,8,5,.95), rgba(2,8,5,.8)),
+                url("https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=1900&q=85")
+                center/cover;
+        }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: .75fr 1.25fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .booking-info {
+            padding-top: 15px;
+        }
+
+        .booking-info p {
+            color: var(--muted);
+            margin-bottom: 25px;
+        }
+
+        .booking-points {
+            display: grid;
+            gap: 12px;
+        }
+
+        .booking-point {
+            display: flex;
+            gap: 12px;
+            color: #d8e3dd;
+            font-size: .9rem;
+        }
+
+        .booking-point span {
+            color: var(--green-bright);
+        }
+
+        .booking-form {
+            padding: 35px;
+            border-radius: 25px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 17px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: .78rem;
+            font-weight: 700;
+            color: #d8e4dd;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            color: white;
+            background: rgba(0,0,0,.35);
+            border: 1px solid rgba(255,255,255,.13);
+            border-radius: 12px;
+            padding: 13px 14px;
+            outline: none;
+            transition: .25s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--green);
+            box-shadow: 0 0 0 3px rgba(67,255,155,.08);
+        }
+
+        .form-group select option {
+            background: #07100b;
+            color: white;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .form-message {
+            display: none;
+            margin-top: 18px;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid rgba(67,255,155,.35);
+            background: rgba(67,255,155,.08);
+            color: var(--green-bright);
+        }
+
+        .form-message.show {
+            display: block;
+        }
+
+        /* =========================================================
+           CONTACT
+           ========================================================= */
+
+        .contact {
+            background:
+                linear-gradient(rgba(3,8,6,.9), rgba(3,8,6,.94)),
+                url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1900&q=85")
+                center/cover;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 25px;
+        }
+
+        .contact-card {
+            padding: 35px;
+            border-radius: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 16px;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+
+        .contact-item:last-child {
+            border-bottom: 0;
+        }
+
+        .contact-icon {
+            min-width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(67,255,155,.08);
+            border: 1px solid rgba(67,255,155,.25);
+            color: var(--green-bright);
+        }
+
+        .contact-item strong {
+            display: block;
+            color: white;
+        }
+
+        .contact-item span,
+        .contact-item a {
+            color: var(--muted);
+            font-size: .9rem;
+        }
+
+        .contact-item a:hover {
+            color: var(--green-bright);
+        }
+
+        .map-wrapper {
+            min-height: 450px;
+            overflow: hidden;
+            border-radius: 25px;
+            border: 1px solid rgba(255,255,255,.1);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 450px;
+            border: 0;
+            filter: grayscale(.7) contrast(1.1) brightness(.65);
+        }
+
+        /* =========================================================
+           CTA
+           ========================================================= */
+
+        .cta {
+            padding: 90px 0;
+            position: relative;
+            background:
+                linear-gradient(90deg, rgba(2,8,5,.84), rgba(2,8,5,.72)),
+                url("https://images.unsplash.com/photo-1535941339077-2dd1c7963098?auto=format&fit=crop&w=2000&q=85")
+                center/cover;
+            text-align: center;
+        }
+
+        .cta h2 {
+            max-width: 800px;
+            margin: auto auto 20px;
+        }
+
+        .cta p {
+            color: #d0dad4;
+            max-width: 650px;
+            margin: 0 auto 28px;
+        }
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        footer {
+            position: relative;
+            padding: 65px 0 25px;
+            background:
+                linear-gradient(rgba(2,6,4,.95), rgba(2,6,4,.98)),
+                url("https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1800&q=70")
+                center/cover;
+            border-top: 1px solid rgba(67,255,155,.1);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.3fr .7fr .7fr;
+            gap: 50px;
+            padding-bottom: 45px;
+        }
+
+        .footer-brand p {
+            color: var(--muted);
+            max-width: 400px;
+            margin: 18px 0;
+        }
+
+        .footer h3 {
+            color: white;
+            margin-bottom: 17px;
+            font-size: .95rem;
+        }
+
+        .footer-links {
+            display: grid;
+            gap: 9px;
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            font-size: .85rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--green-bright);
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 50%;
+            color: #ccd7d1;
+            transition: .25s;
+        }
+
+        .social:hover {
+            border-color: var(--cyan);
+            color: var(--cyan);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            padding-top: 22px;
+            border-top: 1px solid rgba(255,255,255,.08);
+            color: #7f8c85;
+            font-size: .76rem;
+            text-align: center;
+        }
+
+        /* =========================================================
+           SCROLL REVEAL
+           ========================================================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: opacity .8s ease, transform .8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================================
+           RESPONSIVE
+           ========================================================= */
+
+        @media (max-width: 1000px) {
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-grid,
+            .booking-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                min-height: 450px;
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .destination:first-child {
+                grid-row: span 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 760px) {
+
+            .section {
+                padding: 80px 0;
+            }
+
+            .hamburger {
+                display: block;
+                z-index: 1100;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: min(340px, 85%);
+                height: 100vh;
+                padding: 100px 30px 30px;
+                background: rgba(3,8,6,.97);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+                transition: .35s ease;
+                border-left: 1px solid rgba(67,255,155,.15);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-links a {
+                font-size: 1rem;
+            }
+
+            .nav-book {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero {
+                background-position: 65% center;
+            }
+
+            .hero h1 {
+                letter-spacing: -1px;
+            }
+
+            .tour-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tour-card {
+                min-height: 500px;
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 240px;
+            }
+
+            .destination:first-child {
+                grid-row: span 1;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            .booking-form,
+            .contact-card {
+                padding: 24px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 500px) {
+
+            .logo-text strong {
+                font-size: .78rem;
+            }
+
+            .logo-icon {
+                width: 38px;
+                height: 38px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .tour-content {
+                padding: 22px;
+            }
+
+            .tour-content h3 {
+                font-size: 1.65rem;
+            }
+        }
+
+        /* =========================================================
+           REDUCED MOTION
+           ========================================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- =============================================================
+     NAVIGATION
+     ============================================================= -->
+
+<header class="navbar" id="navbar">
+
+    <div class="container nav-inner">
+
+        <a href="#home" class="logo" aria-label="Elephant Hills Tour Management home">
+
+            <div class="logo-icon">🐘</div>
+
+            <div class="logo-text">
+                <span>AFRICAN ADVENTURES</span>
+                <strong>ELEPHANT HILLS</strong>
+            </div>
+
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tours">Tours</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+                <li>
+                    <a href="#booking" class="nav-book">Book Now</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =============================================================
+     HERO
+     ============================================================= -->
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="particles" aria-hidden="true">
+
+        <span class="particle" style="left:12%;top:30%;animation-delay:0s"></span>
+        <span class="particle" style="left:25%;top:70%;animation-delay:2s"></span>
+        <span class="particle" style="left:40%;top:25%;animation-delay:4s"></span>
+        <span class="particle" style="left:60%;top:60%;animation-delay:1s"></span>
+        <span class="particle" style="left:75%;top:35%;animation-delay:3s"></span>
+        <span class="particle" style="left:88%;top:75%;animation-delay:5s"></span>
+
+    </div>
+
+    <div class="container">
+
+        <div class="hero-content reveal">
+
+            <div class="hero-badge">
+                Kenya • Nature • Wildlife • Adventure
+            </div>
+
+            <h1>
+                ELEPHANT HILLS
+                <span>TOUR MANAGEMENT</span>
+            </h1>
+
+            <div class="hero-tagline">
+                “Experience Africa. Discover Nature. Create Memories.”
+            </div>
+
+            <p class="hero-description">
+                Explore breathtaking landscapes, wildlife and unforgettable
+                African adventures with Elephant Hills Tour Management.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#tours" class="btn btn-primary">
+                    Explore Tours →
+                </a>
+
+                <a href="#booking" class="btn btn-outline">
+                    Book Your Adventure
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+
+        <div class="container">
+
+            <div class="scroll-indicator">
+                <span class="scroll-line"></span>
+                Scroll to explore
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     TOURS
+     ============================================================= -->
+
+<section class="section tours" id="tours">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+
+            <div class="eyebrow">Our Experiences</div>
+
+            <h2>Journeys Beyond Ordinary</h2>
+
+            <p>
+                Discover carefully designed experiences that bring you closer
+                to African wildlife, landscapes and unforgettable moments.
+            </p>
+
+        </div>
+
+
+        <div class="tour-grid" id="tourGrid">
+
+            <!-- TOUR 1 -->
+
+            <article class="tour-card reveal">
+
+                <img
+                    class="tour-image"
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1200&q=80"
+                    alt="African elephant in the wild">
+
+                <div class="tour-overlay"></div>
+
+                <div class="tour-content">
+
+                    <span class="tour-tag">WILDLIFE</span>
+
+                    <h3>Elephant Safari Adventure</h3>
+
+                    <p>
+                        Step into the wild and experience unforgettable
+                        elephant and wildlife encounters.
+                    </p>
+
+                    <div class="tour-details">
+                        <span>◷ Full Day</span>
+                        <span>◆ Guided Safari</span>
+                        <span>● Nature Exploration</span>
+                    </div>
+
+                    <div class="tour-actions">
+
+                        <button
+                            class="btn btn-outline view-tour"
+                            data-tour="Elephant Safari Adventure">
+                            View Tour
+                        </button>
+
+                        <a href="#booking" class="btn btn-primary">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TOUR 2 -->
+
+            <article class="tour-card reveal">
+
+                <img
+                    class="tour-image"
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+                    alt="Mountain and nature hiking trail">
+
+                <div class="tour-overlay"></div>
+
+                <div class="tour-content">
+
+                    <span class="tour-tag">ADVENTURE</span>
+
+                    <h3>Elephant Hills Nature Trail</h3>
+
+                    <p>
+                        Explore scenic trails, peaceful landscapes and
+                        spectacular hilltop views.
+                    </p>
+
+                    <div class="tour-details">
+                        <span>◷ Half / Full Day</span>
+                        <span>◆ Hiking</span>
+                        <span>● Photography</span>
+                    </div>
+
+                    <div class="tour-actions">
+
+                        <button
+                            class="btn btn-outline view-tour"
+                            data-tour="Elephant Hills Nature Trail">
+                            View Tour
+                        </button>
+
+                        <a href="#booking" class="btn btn-primary">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TOUR 3 -->
+
+            <article class="tour-card reveal">
+
+                <img
+                    class="tour-image"
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1200&q=80"
+                    alt="African wildlife safari">
+
+                <div class="tour-overlay"></div>
+
+                <div class="tour-content">
+
+                    <span class="tour-tag">DISCOVERY</span>
+
+                    <h3>African Wildlife Experience</h3>
+
+                    <p>
+                        Discover the beauty and diversity of African wildlife
+                        through guided exploration.
+                    </p>
+
+                    <div class="tour-details">
+                        <span>◷ Full Day</span>
+                        <span>◆ Wildlife Viewing</span>
+                        <span>● Guided Exploration</span>
+                    </div>
+
+                    <div class="tour-actions">
+
+                        <button
+                            class="btn btn-outline view-tour"
+                            data-tour="African Wildlife Experience">
+                            View Tour
+                        </button>
+
+                        <a href="#booking" class="btn btn-primary">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TOUR 4 -->
+
+            <article class="tour-card reveal">
+
+                <img
+                    class="tour-image"
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=80"
+                    alt="African sunset over hills">
+
+                <div class="tour-overlay"></div>
+
+                <div class="tour-content">
+
+                    <span class="tour-tag">SUNSET</span>
+
+                    <h3>Sunset Hills Experience</h3>
+
+                    <p>
+                        Slow down, breathe and watch the African sky transform
+                        into a spectacular sunset.
+                    </p>
+
+                    <div class="tour-details">
+                        <span>◷ Evening</span>
+                        <span>◆ Sunset Views</span>
+                        <span>● Photography</span>
+                    </div>
+
+                    <div class="tour-actions">
+
+                        <button
+                            class="btn btn-outline view-tour"
+                            data-tour="Sunset Hills Experience">
+                            View Tour
+                        </button>
+
+                        <a href="#booking" class="btn btn-primary">
+                            Book Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     DESTINATIONS
+     ============================================================= -->
+
+<section class="section destinations" id="destinations">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+
+            <div class="eyebrow">Explore Kenya</div>
+
+            <h2>Destinations Worth Discovering</h2>
+
+            <p>
+                Start around Gatakaini and discover surrounding natural
+                attractions. More destinations can easily be added later.
+            </p>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+            <article class="destination reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=80"
+                    alt="African savannah landscape">
+
+                <div class="destination-content">
+
+                    <span>LOCAL BASE</span>
+                    <h3>Gatakaini</h3>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80"
+                    alt="African sunset landscape">
+
+                <div class="destination-content">
+
+                    <span>NATURE</span>
+                    <h3>Sunset Hills</h3>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80"
+                    alt="African forest">
+
+                <div class="destination-content">
+
+                    <span>FOREST</span>
+                    <h3>Forest Trails</h3>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=80"
+                    alt="Mountain landscape">
+
+                <div class="destination-content">
+
+                    <span>ADVENTURE</span>
+                    <h3>Mountain Views</h3>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=900&q=80"
+                    alt="African wildlife">
+
+                <div class="destination-content">
+
+                    <span>WILDLIFE</span>
+                    <h3>Wildlife Country</h3>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     ABOUT
+     ============================================================= -->
+
+<section class="section about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image reveal">
+
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1400&q=85"
+                    alt="Beautiful African landscape">
+
+                <div class="about-badge">
+
+                    <strong>Experience Africa Differently</strong>
+
+                    <span>
+                        Nature • Wildlife • Adventure • Memories
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-copy reveal">
+
+                <div class="eyebrow">About Elephant Hills</div>
+
+                <h2>Nature Is Our Destination.</h2>
+
+                <p>
+                    Elephant Hills Tour Management provides memorable nature,
+                    wildlife and adventure experiences designed for explorers
+                    who want to experience Africa beyond the ordinary.
+                </p>
+
+                <p>
+                    From scenic trails and spectacular landscapes to wildlife
+                    experiences and peaceful sunsets, our goal is to connect
+                    travelers with authentic African environments.
+                </p>
+
+                <p>
+                    Whether you are traveling alone, with friends, family or
+                    a group, we create experiences built around discovery,
+                    safety and unforgettable memories.
+                </p>
+
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>100+</strong>
+                        <span>Adventures</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>50+</strong>
+                        <span>Destinations</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>500+</strong>
+                        <span>Happy Explorers</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>✓</strong>
+                        <span>Professional Guides</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     WHY CHOOSE US
+     ============================================================= -->
+
+<section class="section why">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+
+            <div class="eyebrow">Why Elephant Hills</div>
+
+            <h2>Adventure With Confidence</h2>
+
+            <p>
+                We combine authentic nature experiences with professional
+                planning and customer-focused service.
+            </p>
+
+        </div>
+
+
+        <div class="features">
+
+            <article class="feature reveal">
+
+                <div class="feature-icon">✦</div>
+
+                <h3>Experienced Guides</h3>
+
+                <p>
+                    Friendly and knowledgeable guides help make every journey
+                    informative, comfortable and memorable.
+                </p>
+
+            </article>
+
+
+            <article class="feature reveal">
+
+                <div class="feature-icon">◆</div>
+
+                <h3>Safe Adventures</h3>
+
+                <p>
+                    We prioritize responsible planning and safety throughout
+                    your travel experience.
+                </p>
+
+            </article>
+
+
+            <article class="feature reveal">
+
+                <div class="feature-icon">♧</div>
+
+                <h3>Authentic Nature Experiences</h3>
+
+                <p>
+                    Experience landscapes, wildlife and natural environments
+                    without losing the feeling of genuine discovery.
+                </p>
+
+            </article>
+
+
+            <article class="feature reveal">
+
+                <div class="feature-icon">✧</div>
+
+                <h3>Memorable Journeys</h3>
+
+                <p>
+                    Every trip is designed to give you stories and moments
+                    worth remembering long after you return home.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     GALLERY
+     ============================================================= -->
+
+<section class="section gallery" id="gallery">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+
+            <div class="eyebrow">The Elephant Hills Gallery</div>
+
+            <h2>See The Wild Through Our Eyes</h2>
+
+            <p>
+                A visual glimpse into the landscapes, wildlife and adventures
+                that make Africa unforgettable.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1000&q=80"
+                    alt="Elephant in Africa">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=80"
+                    alt="African savannah">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1000&q=80"
+                    alt="Wildlife">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1000&q=80"
+                    alt="Forest trail">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80"
+                    alt="Mountain landscape">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80"
+                    alt="Sunset">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1000&q=80"
+                    alt="African hills">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=1000&q=80"
+                    alt="African safari landscape">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                    loading="lazy"
+                    src="https://images.unsplash.com/photo-1535941339077-2dd1c7963098?auto=format&fit=crop&w=1000&q=80"
+                    alt="African wildlife">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     LIGHTBOX
+     ============================================================= -->
+
+<div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Image viewer">
+
+    <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image viewer">
+        ×
+    </button>
+
+    <img id="lightboxImage" src="" alt="Expanded gallery image">
+
+</div>
+
+
+<!-- =============================================================
+     BOOKING
+     ============================================================= -->
+
+<section class="section booking" id="booking">
+
+    <div class="container">
+
+        <div class="booking-grid">
+
+            <div class="booking-info reveal">
+
+                <div class="eyebrow">Start Your Journey</div>
+
+                <h2>Book Your African Adventure</h2>
+
+                <p>
+                    Tell us what kind of experience you are looking for and
+                    our team can help plan your next journey.
+                </p>
+
+                <div class="booking-points">
+
+                    <div class="booking-point">
+                        <span>✓</span>
+                        Flexible adventure experiences
+                    </div>
+
+                    <div class="booking-point">
+                        <span>✓</span>
+                        Nature and wildlife exploration
+                    </div>
+
+                    <div class="booking-point">
+                        <span>✓</span>
+                        Professional guidance
+                    </div>
+
+                    <div class="booking-point">
+                        <span>✓</span>
+                        Experiences for individuals and groups
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <form
+                class="booking-form glass reveal"
+                id="bookingForm"
+                novalidate>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name *
+                        </label>
+
+                        <input
+                            id="fullName"
+                            name="fullName"
+                            type="text"
+                            autocomplete="name"
+                            placeholder="Your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email *
+                        </label>
+
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            autocomplete="email"
+                            placeholder="you@example.com"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number *
+                        </label>
+
+                        <input
+                            id="phone"
+                            name="phone"
+                            type="tel"
+                            autocomplete="tel"
+                            placeholder="+254..."
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="tour">
+                            Select Tour *
+                        </label>
+
+                        <select id="tour" name="tour" required>
+
+                            <option value="">
+                                Choose an experience
+                            </option>
+
+                            <option>
+                                Elephant Safari Adventure
+                            </option>
+
+                            <option>
+                                Elephant Hills Nature Trail
+                            </option>
+
+                            <option>
+                                African Wildlife Experience
+                            </option>
+
+                            <option>
+                                Sunset Hills Experience
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="guests">
+                            Number of Guests *
+                        </label>
+
+                        <input
+                            id="guests"
+                            name="guests"
+                            type="number"
+                            min="1"
+                            max="100"
+                            placeholder="1"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="date">
+                            Preferred Date *
+                        </label>
+
+                        <input
+                            id="date"
+                            name="date"
+                            type="date"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group full">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Tell us anything important about your adventure..."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="btn btn-primary form-submit"
+                    type="submit">
+
+                    Submit Booking →
+
+                </button>
+
+
+                <div
+                    class="form-message"
+                    id="formMessage"
+                    role="alert">
+
+                    ✓ Thank you! Your booking request has been received.
+                    We will contact you soon.
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     CONTACT
+     ============================================================= -->
+
+<section class="section contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+
+            <div class="eyebrow">Get In Touch</div>
+
+            <h2>Let's Plan Your Journey</h2>
+
+            <p>
+                Have a question, special request or want to create a custom
+                experience? Get in touch with Elephant Hills.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-card glass reveal">
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">✉</div>
+
+                    <div>
+                        <strong>Email</strong>
+
+                        <a href="mailto:timotheusgitau@gmail.com">
+                            timotheusgitau@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">☎</div>
+
+                    <div>
+                        <strong>Phone</strong>
+
+                        <a href="tel:+254715635720">
+                            0715635720
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">◆</div>
+
+                    <div>
+                        <strong>Location</strong>
+                        <span>Gatakaini, Kenya</span>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">◉</div>
+
+                    <div>
+
+                        <strong>WhatsApp</strong>
+
+                        <span>
+                            Chat privately with our team.
+                        </span>
+
+                        <br><br>
+
+                        <button
+                            class="btn btn-primary"
+                            id="whatsappButton"
+                            type="button">
+                            Chat on WhatsApp
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="map-wrapper glass reveal">
+
+                <iframe
+                    title="Map showing Gatakaini"
+                    loading="lazy"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=36.75%2C-0.75%2C37.15%2C-0.45&layer=mapnik&marker=-0.60%2C36.95">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =============================================================
+     CTA
+     ============================================================= -->
+
+<section class="cta">
+
+    <div class="container reveal">
+
+        <div class="eyebrow">
+            Your African Story Starts Here
+        </div>
+
+        <h2>
+            Leave With Memories.
+            Return With Stories.
+        </h2>
+
+        <p>
+            Discover landscapes, wildlife and experiences that stay with you
+            long after the journey ends.
+        </p>
+
+        <a href="#booking" class="btn btn-primary">
+            Plan My Adventure →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =============================================================
+     FOOTER
+     ============================================================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <div class="logo-icon">🐘</div>
+
+                    <div class="logo-text">
+                        <span>AFRICAN ADVENTURES</span>
+                        <strong>ELEPHANT HILLS</strong>
+                    </div>
+
+                </a>
+
+                <p>
+                    Experience Africa. Discover Nature. Create Memories.
+                </p>
+
+                <div class="socials">
+
+                    <a href="#" class="social" aria-label="Facebook">
+                        f
+                    </a>
+
+                    <a href="#" class="social" aria-label="Instagram">
+                        ◎
+                    </a>
+
+                    <a href="#" class="social" aria-label="TikTok">
+                        ♪
+                    </a>
+
+                    <a href="#" class="social" aria-label="YouTube">
+                        ▶
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tours">Tours</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#about">About</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h3>Company</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#booking">Booking</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 Elephant Hills Tour Management.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+    /* =========================================================
+       EASY WEBSITE CONFIGURATION
+       ========================================================= */
+
+    const SITE_CONFIG = {
+
+        /*
+         * Replace this with the actual WhatsApp number.
+         *
+         * IMPORTANT:
+         * Use international format without +, spaces or brackets.
+         *
+         * Example:
+         * Kenya number 0712345678
+         * becomes:
+         * 254712345678
+         */
+        WHATSAPP_NUMBER: "254715635720",
+
+        WHATSAPP_MESSAGE:
+            "Hello Elephant Hills Tour Management! I would like to know more about your tours.",
+
+        COMPANY_EMAIL:
+            "timotheusgitau@gmail.com",
+
+        PHONE:
+            "0715635720",
+
+        LOCATION:
+            "Gatakaini, Kenya"
+
+    };
+
+
+    /* =========================================================
+       MOBILE NAVIGATION
+       ========================================================= */
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+
+        const isOpen = navLinks.classList.toggle("active");
+
+        hamburger.setAttribute(
+            "aria-expanded",
+            isOpen
+        );
+
+        hamburger.textContent = isOpen ? "×" : "☰";
+
+        document.body.classList.toggle(
+            "no-scroll",
+            isOpen
+        );
+
+    });
+
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navLinks.classList.remove("active");
+
+            hamburger.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+            hamburger.textContent = "☰";
+
+            document.body.classList.remove("no-scroll");
+
+        });
+
+    });
+
+
+    /* =========================================================
+       STICKY NAVBAR
+       ========================================================= */
+
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+
+        if (window.scrollY > 50) {
+
+            navbar.classList.add("scrolled");
+
+        } else {
+
+            navbar.classList.remove("scrolled");
+
+        }
+
+    });
+
+
+    /* =========================================================
+       SCROLL REVEAL ANIMATION
+       ========================================================= */
+
+    const revealElements =
+        document.querySelectorAll(".reveal");
+
+    const revealObserver =
+        new IntersectionObserver(
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("visible");
+
+                        revealObserver.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: .12
+            }
+        );
+
+
+    revealElements.forEach(element => {
+
+        revealObserver.observe(element);
+
+    });
+
+
+    /* =========================================================
+       GALLERY LIGHTBOX
+       ========================================================= */
+
+    const lightbox =
+        document.getElementById("lightbox");
+
+    const lightboxImage =
+        document.getElementById("lightboxImage");
+
+    const lightboxClose =
+        document.getElementById("lightboxClose");
+
+
+    document.querySelectorAll(".gallery-item").forEach(item => {
+
+        item.addEventListener("click", () => {
+
+            const image =
+                item.querySelector("img");
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+
+            lightbox.classList.add("active");
+
+            document.body.classList.add("no-scroll");
+
+            lightboxClose.focus();
+
+        });
+
+    });
+
+
+    function closeLightbox() {
+
+        lightbox.classList.remove("active");
+
+        document.body.classList.remove("no-scroll");
+
+        lightboxImage.src = "";
+
+    }
+
+
+    lightboxClose.addEventListener(
+        "click",
+        closeLightbox
+    );
+
+
+    lightbox.addEventListener("click", event => {
+
+        if (event.target === lightbox) {
+
+            closeLightbox();
+
+        }
+
+    });
+
+
+    document.addEventListener("keydown", event => {
+
+        if (event.key === "Escape") {
+
+            closeLightbox();
+
+        }
+
+    });
+
+
+    /* =========================================================
+       TOUR BUTTONS
+       ========================================================= */
+
+    document.querySelectorAll(".view-tour").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const tour =
+                button.dataset.tour;
+
+            const tourDescriptions = {
+
+                "Elephant Safari Adventure":
+                    "A wildlife-focused adventure featuring elephant encounters, guided exploration and nature discovery.",
+
+                "Elephant Hills Nature Trail":
+                    "A scenic nature experience featuring hiking, hill views and photography opportunities.",
+
+                "African Wildlife Experience":
+                    "Discover African wildlife through guided exploration and responsible nature experiences.",
+
+                "Sunset Hills Experience":
+                    "Enjoy spectacular sunset views, photography opportunities and a relaxing evening in nature."
+
+            };
+
+            const description =
+                tourDescriptions[tour] ||
+                "An unforgettable Elephant Hills experience.";
+
+            alert(
+                tour +
+                "\n\n" +
+                description +
+                "\n\nUse the Book Now section to request this experience."
+            );
+
+        });
+
+    });
+
+
+    /* =========================================================
+       BOOKING FORM
+       ========================================================= */
+
+    const bookingForm =
+        document.getElementById("bookingForm");
+
+    const formMessage =
+        document.getElementById("formMessage");
+
+    const dateInput =
+        document.getElementById("date");
+
+
+    /* Prevent users from selecting dates in the past */
+
+    const today =
+        new Date().toISOString().split("T")[0];
+
+    dateInput.min = today;
+
+
+    bookingForm.addEventListener("submit", event => {
+
+        event.preventDefault();
+
+        if (!bookingForm.checkValidity()) {
+
+            bookingForm.reportValidity();
+
+            return;
+
+        }
+
+
+        const name =
+            document.getElementById("fullName").value.trim();
+
+        const email =
+            document.getElementById("email").value.trim();
+
+        const phone =
+            document.getElementById("phone").value.trim();
+
+        const tour =
+            document.getElementById("tour").value;
+
+        const guests =
+            document.getElementById("guests").value;
+
+        const date =
+            document.getElementById("date").value;
+
+        const message =
+            document.getElementById("message").value.trim();
+
+
+        /*
+         * This creates an email request.
+         *
+         * For a real production booking system,
+         * connect this form to a backend/API,
+         * Formspree, Netlify Forms, your own server,
+         * or another secure form service.
+         */
+
+        const subject =
+            encodeURIComponent(
+                "New Elephant Hills Booking Request"
+            );
+
+
+        const emailBody =
+            encodeURIComponent(
+                `New booking request
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Tour: ${tour}
+Guests: ${guests}
+Preferred Date: ${date}
+
+Message:
+${message || "No additional message."}`
+            );
+
+
+        /*
+         * Open user's email application.
+         */
+
+        window.location.href =
+            `mailto:${SITE_CONFIG.COMPANY_EMAIL}?subject=${subject}&body=${emailBody}`;
+
+
+        formMessage.classList.add("show");
+
+        bookingForm.reset();
+
+        dateInput.min = today;
+
+    });
+
+
+    /* =========================================================
+       WHATSAPP
+       ========================================================= */
+
+    document
+        .getElementById("whatsappButton")
+        .addEventListener("click", () => {
+
+            const number =
+                SITE_CONFIG.WHATSAPP_NUMBER.replace(/\D/g, "");
+
+            const message =
+                encodeURIComponent(
+                    SITE_CONFIG.WHATSAPP_MESSAGE
+                );
+
+            const whatsappURL =
+                `https://wa.me/${number}?text=${message}`;
+
+            window.open(
+                whatsappURL,
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+        });
+
+
+    /* =========================================================
+       SMOOTH INTERNAL LINKS
+       ========================================================= */
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+        anchor.addEventListener("click", event => {
+
+            const targetID =
+                anchor.getAttribute("href");
+
+            if (
+                targetID === "#" ||
+                !document.querySelector(targetID)
+            ) {
+                return;
+            }
+
+            event.preventDefault();
+
+            document
+                .querySelector(targetID)
+                .scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+        });
+
+    });
+
+
+    /* =========================================================
+       SUBTLE HERO PARALLAX
+       ========================================================= */
+
+    const hero =
+        document.querySelector(".hero");
+
+
+    window.addEventListener("scroll", () => {
+
+        if (window.innerWidth > 760) {
+
+            const scroll =
+                window.scrollY;
+
+            if (scroll < window.innerHeight) {
+
+                hero.style.backgroundPosition =
+                    `center calc(50% + ${scroll * 0.12}px)`;
+
+            }
+
+        }
+
+    });
+
+
+    /* =========================================================
+       IMAGE ERROR FALLBACK
+       ========================================================= */
+
+    document.querySelectorAll("img").forEach(image => {
+
+        image.addEventListener("error", () => {
+
+            image.style.background =
+                "linear-gradient(135deg,#07130d,#10251a)";
+
+            image.alt =
+                "Elephant Hills nature image";
+
+        });
+
+    });
+
+
+    /* =========================================================
+       CURRENT YEAR
+       ========================================================= */
+
+    /*
+     * The requested copyright is 2026.
+     * This keeps the site easy to maintain in future years.
+     */
+
+    const currentYear =
+        new Date().getFullYear();
+
+    if (currentYear > 2026) {
+
+        document.querySelector(".copyright").innerHTML =
+            `© ${currentYear} Elephant Hills Tour Management. All Rights Reserved.`;
+
+    }
+
+</script>
+
+</body>
+</html>
